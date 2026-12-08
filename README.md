@@ -13,4 +13,4 @@ Estudiante de **Desarrollo de Aplicaciones Multiplataforma (DAM)** en Getafe y f
 ### Ahora mismo
 Aprendiendo Java con bases de datos en 1.º de DAM · Preparando el Cambridge B2 First
 
-📍 Valdemoro (Madrid) · ✉️ hugocorralesperez9@gmail.com · [LinkedIn](www.linkedin.com/in/hugo-corrales-pérez-0551a5455)
+📍 Valdemoro (Madrid) · ✉️ hugocorralesperez9@gmail.com · [LinkedIn](www.linkedin.com/in/hugocorralesperez)
